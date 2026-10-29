@@ -45,6 +45,9 @@ The firmware is still under development and has not been tested with the complet
 
 ## PCB enclosure
 
+<img width="1207" height="781" alt="image" src="https://github.com/user-attachments/assets/d8ecd83b-e525-4be4-80b0-0dd8ce658cd0" />
+
+
 I designed the enclosure around the 100 × 83.5 mm PCB. I imported the PCB model into Onshape to check where the components and connectors end up. The enclosure has:
 
 - A base with four posts for the PCB.
