@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 2 | Tier 1 | 12.3h | 4 |
+| Week 2 | Tier 1 | 15.3h | 4 |
 
 ## Contents
 
@@ -160,7 +160,7 @@ I have printed the coil bobbin, sensor module and two track parts. I Wound the c
 
 ### 2026-11-28: Today I have figured out why the ball was not acclerating erlier. So I made an increadibly stupid mistake, I bought wrong MOSFETs ( AOT286L) they open at around 10V and I was openig them with 3.3V. Th
 
-**3h**
+**6h**
 
 Today I have figured out why the ball was not acclerating erlier. So I made an increadibly stupid mistake, I bought wrong MOSFETs ( AOT286L) they open at around 10V and I was openig them with 3.3V. That happend because I wanted to save a little bit of money so I chose those MOSFETs because AI told me that they are the same as IRLZ44NPBF but it just made it up. I made the mistake of not checking it that was really stupid of me....
 I will try to fix this using BC547 transitors that I have.
@@ -168,8 +168,16 @@ I made a driver for the mosfet using two  BC547 transitors, two 10k omh resistor
 
 ![image](https://halflife.hackclub-assets.com/sessions/D1H5wjMaoqfsZfeTslugwWB4nIQcEzNR/ce7b1acc3da74a96190b919bf9ff56fcdbfb52f4e9a9713dcb23ed4333376597.png)
 
-at first it did't work but it turned out that I confused the collector of T2 with the base of T2. After I fixed that everything works good> I tested the coil with 15ms pulses and the matel ball jumped so it's working very well.
+at first it did't work but it turned out that I confused the collector of T2 with the base of T2. After I fixed that everything works good. I tested the coil with 15ms pulses and the matel ball jumped so it's working very well.
 
 ![image](https://halflife.hackclub-assets.com/sessions/D1H5wjMaoqfsZfeTslugwWB4nIQcEzNR/b25446516811f4c0f86a3cd88d3b054ab7a9120cf35450f6481de9c1ad0a2dfb.png)
 
 ![image](https://halflife.hackclub-assets.com/sessions/D1H5wjMaoqfsZfeTslugwWB4nIQcEzNR/41d4f84198c1c954cca6fae3a66c9d15730338d54a671cbffc98bb211593bb5e.png)
+
+Next I days I worked on finishing all the drivers for MOSFETs and making them less crappy. This took me a lot of time 3h or even more.
+
+![image](https://halflife.hackclub-assets.com/sessions/D1H5wjMaoqfsZfeTslugwWB4nIQcEzNR/57692960da8bba7b7b851aa3b07eb178679e5a6240fa14d6f425662662560dde.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/D1H5wjMaoqfsZfeTslugwWB4nIQcEzNR/509586f0880247aa73a62579a73e5b5abd99ab600047d690771b857f03d0d37a.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/D1H5wjMaoqfsZfeTslugwWB4nIQcEzNR/da32b51789776736c6239d7f28305f2c5488057244d40c3cb98329f9b60cd8df.png)
